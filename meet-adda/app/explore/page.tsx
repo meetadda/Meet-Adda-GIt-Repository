@@ -30,7 +30,7 @@ export default function ExplorePage() {
         </h2>
 
         <p>
-          Meet Adda helps solo travelers, backpackers, and groups connect,
+          Meet Adda  Abhi helps solo travelers, backpackers, and groups connect,
           share plans, and find travel buddies for upcoming trips.
         </p>
 
